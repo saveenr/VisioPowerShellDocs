@@ -18,10 +18,9 @@ Unlock-VisioShape [-Aspect] [-Begin] [-CalcWH] [-Crop] [-CustProp] [-Delete]
 
 ## Parameters
 
-The available switches mirror those of [Lock-VisioShape](lock-visioshape.md); see that page for the per-switch effect description. Each is `SwitchParameter` and optional. The non-switch parameter:
-
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
+| `-Aspect`, `-Begin`, `-CalcWH`, `-Crop`, `-CustProp`, `-Delete`, `-End`, `-Format`, `-FromGroupFormat`, `-Group`, `-Height`, `-MoveX`, `-MoveY`, `-Rotate`, `-Select`, `-TextEdit`, `-ThemeColors`, `-ThemeEffects`, `-VertexEdit`, `-Width` | `SwitchParameter` | No | Clears the matching lock. The switches are the same as for [Lock-VisioShape](lock-visioshape.md); see that page for what each lock does. |
 | `-Shape` | `Shape[]` | No | Shapes to unlock. If omitted, the active selection is used. |
 
 ## Examples

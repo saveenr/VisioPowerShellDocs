@@ -4,7 +4,7 @@ These cmdlets work with the ShapeSheet of shapes: size, position, fill, line, ch
 
 * [`New-VisioShapeCells`](new-visioshapecells.md): create a blank `ShapeCells` object to populate.
 * [`Get-VisioShapeCells`](get-visioshapecells.md): read cells off one or more shapes as a DataTable.
-* `Set-VisioShapeCells`: write a populated `ShapeCells` to one or more shapes (covered in [Shape cells](working-with-shape-cells.md) and [Set-VisioShapeCells for text](format-text.md)).
+* [`Set-VisioShapeCells`](set-visioshapecells.md): write a populated `ShapeCells` to one or more shapes (see also [Shape cells](working-with-shape-cells.md) and [Set-VisioShapeCells for text](format-text.md)).
 
 The pattern is the same for all of them: build a cells object, set the properties you care about, write it back.
 

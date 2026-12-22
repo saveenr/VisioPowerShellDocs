@@ -4,6 +4,15 @@ This page lists notable changes to the **Visio PowerShell** documentation, newes
 
 For the module's own release notes, see [Release history](developer-info/release-history.md).
 
+## 2026-12: Cmdlet pages checked against the module
+
+* Every cmdlet now has a page or an entry in [Other cmdlets](cmdlets/other-cmdlets.md). New pages: [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md) and [Set-VisioShapeCells](cmdlets/shapecells/set-visioshapecells.md). The Container page is now [New-VisioContainer](cmdlets/container.md), with syntax and parameters.
+* [Redo-VisioApplication](cmdlets/visioapplication/redo-visioapplication.md) is now in the table of contents.
+* Corrections:
+  * [Select-VisioShape](cmdlets/shapes/selecting-shapes.md) `-Shapes` adds to the selection. The page said it replaces it.
+  * [Get-VisioShapeCells](cmdlets/shapecells/get-visioshapecells.md) `-Cell` does not accept wildcards in module 5.1.0 and earlier. The page said it does. They work after 5.1.0 (unreleased), also in [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md).
+  * [New-VisioContainer](cmdlets/container.md) needs at least one selected shape, and its example uses a master that exists in Visio 2013 and later.
+
 ## 2026-11: Visio PowerShell 5.1.0 release
 
 * [Out-VisioApplication](cmdlets/visioapplication/out-visioapplication.md)

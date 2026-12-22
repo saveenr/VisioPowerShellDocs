@@ -2,7 +2,7 @@
 
 To read the cell values of a shape, use [`Get-VisioShapeCells`](get-visioshapecells.md). It returns a `System.Data.DataTable`.
 
-To write cell values, first create a `ShapeCells` object with [`New-VisioShapeCells`](new-visioshapecells.md). Set the properties you care about. Finally, hand the object to `Set-VisioShapeCells`.
+To write cell values, first create a `ShapeCells` object with [`New-VisioShapeCells`](new-visioshapecells.md). Set the properties you care about. Finally, hand the object to [`Set-VisioShapeCells`](set-visioshapecells.md).
 
 ### Working with shape cells
 
