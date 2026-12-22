@@ -2,7 +2,7 @@
 
 A `GridLayout` places shapes in rows and columns. You choose the master to use, the number of columns and rows and a default cell size, then set the text of each cell and pass the layout to [`Out-VisioApplication`](../cmdlets/visioapplication/out-visioapplication.md).
 
-A [data table](drawing-data-tables.md) gives every cell the same size; a grid lets you set the width of each column and the height of each row, and the text and formatting of each cell.
+A [data table](drawing-data-tables.md) gives every cell the same size unless you [size its columns and rows](drawing-data-tables.md#size-columns-and-rows-individually) (unreleased: added after module 5.1.0). A grid lets you set the width of each column and the height of each row, and also the text and formatting of each cell.
 
 ```powershell
 Import-Module Visio
