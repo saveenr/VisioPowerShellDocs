@@ -11,6 +11,8 @@ For the module's own release notes, see [Release history](developer-info/release
 * Corrections:
   * [Select-VisioShape](cmdlets/shapes/selecting-shapes.md) `-Shapes` adds to the selection. The page said it replaces it.
   * [Get-VisioShapeCells](cmdlets/shapecells/get-visioshapecells.md) `-Cell` does not accept wildcards in module 5.1.0 and earlier. The page said it does. They work after 5.1.0 (unreleased), also in [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md).
+  * [New-VisioShapeCells](cmdlets/shapecells/new-visioshapecells.md) and [New-VisioPageCells](cmdlets/pages/new-visiopagecells.md) `-Count` return one list object. The pages said an array.
+  * [Copy-VisioShape](cmdlets/shapes/copy-visioshape.md): the example that captures the duplicates now uses `Get-VisioShape -ActiveSelection`. It returned every shape on the page.
   * [New-VisioContainer](cmdlets/container.md) needs at least one selected shape, and its example uses a master that exists in Visio 2013 and later.
 
 ## 2026-11: Visio PowerShell 5.1.0 release

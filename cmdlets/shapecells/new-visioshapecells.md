@@ -14,7 +14,7 @@ New-VisioShapeCells [-Count <Int32>]
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Count` | `Int32` | No | If supplied, returns an array of `Count` empty `ShapeCells` objects. If omitted, returns a single object. |
+| `-Count` | `Int32` | No | If supplied, returns one list holding `Count` empty `ShapeCells` objects. If omitted, returns a single object. |
 
 ## Examples
 
@@ -30,7 +30,7 @@ Set-VisioShapeCells -Cells $cells -Shape $shape
 
 ### Create several at once
 
-Use `-Count` to get an array of empty `ShapeCells` objects, one per shape you intend to update.
+Use `-Count` to get a list of empty `ShapeCells` objects, one per shape you intend to update. The list is a single `List<ShapeCells>` object: you can index it and pass it to `-Cells`, but the pipeline sees one value, so `@(New-VisioShapeCells -Count 3).Count` is 1. Read `$allcells.Count` instead ([issue #291](https://github.com/saveenr/VisioAutomation/issues/291)).
 
 ```powershell
 $shapes   = Get-VisioShape

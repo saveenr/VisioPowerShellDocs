@@ -14,7 +14,7 @@ New-VisioPageCells [-Count <Int32>]
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Count` | `Int32` | No | If supplied, returns an array of `Count` empty `PageCells` objects. If omitted, returns a single object. |
+| `-Count` | `Int32` | No | If supplied, returns one list holding `Count` empty `PageCells` objects. If omitted, returns a single object. |
 
 ## Examples
 
@@ -29,7 +29,7 @@ Set-VisioPageCells -Cells $cells
 
 ### Create several at once
 
-Use `-Count` to get an array of empty `PageCells` objects, one per page you intend to update.
+Use `-Count` to get a list of empty `PageCells` objects, one per page you intend to update. The list is a single `List<PageCells>` object: you can index it and pass it to `-Cells`, but the pipeline sees one value, so `@(New-VisioPageCells -Count 3).Count` is 1. Read `$allcells.Count` instead ([issue #291](https://github.com/saveenr/VisioAutomation/issues/291)).
 
 ```powershell
 $pages    = Get-VisioPage
