@@ -16,7 +16,7 @@ Select-VisioShape [-SelectionOperation] <ShapeSelectionOperation>
 
 | Parameter | Type | Required | Parameter set | Description |
 | --- | --- | --- | --- | --- |
-| `-Shapes` | `Shape[]` | Yes (positional) | SelectByShapes | Shapes to select. The list replaces the current selection. |
+| `-Shapes` | `Shape[]` | Yes (positional) | SelectByShapes | Shapes to select. They are **added** to the current selection. To select only these shapes, run `Select-VisioShape SelectNone` first. |
 | `-SelectionOperation` | `ShapeSelectionOperation` | Yes (positional) | SelectByOperation | One of `SelectAll`, `SelectNone`, `InvertSelection`. |
 
 ## Examples
@@ -51,6 +51,8 @@ $s1 = New-VisioShape -Master $rect_m -Position (New-VisioPoint 0 0)
 $s2 = New-VisioShape -Master $rect_m -Position (New-VisioPoint 2 2)
 $s3 = New-VisioShape -Master $rect_m -Position (New-VisioPoint 4 4)
 
+# Clear the selection first: -Shapes adds to what is already selected
+Select-VisioShape SelectNone
 Select-VisioShape -Shapes $s1,$s3
 ```
 
