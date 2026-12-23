@@ -15,4 +15,4 @@ The PageSheet of a page is its ShapeSheet equivalent; see the related [PageCells
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Page`](https://saveenr.gitbook.io/visioautomation/visio-scripting/page) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Page`](https://saveenr.gitbook.io/visioautomation/visio-scripting/page) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

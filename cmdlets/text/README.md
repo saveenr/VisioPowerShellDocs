@@ -7,4 +7,4 @@ Each Visio shape can carry a single text string. The **Text** cmdlets read and w
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Text`](https://saveenr.gitbook.io/visioautomation/visio-scripting/text) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Text`](https://saveenr.gitbook.io/visioautomation/visio-scripting/text) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

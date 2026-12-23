@@ -11,4 +11,4 @@ For internal-use named values (used as variables in shape formulas, not surfaced
 
 ## On the C# side
 
-These cmdlets wrap the [`client.CustomProperty`](https://saveenr.gitbook.io/visioautomation/visio-scripting/custom-property) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.CustomProperty`](https://saveenr.gitbook.io/visioautomation/visio-scripting/custom-property) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

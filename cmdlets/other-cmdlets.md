@@ -15,4 +15,4 @@ The Visio module ships a few small or specialised cmdlets that don't have their 
 
 ## On the C# side
 
-These cmdlets dispatch across several VisioScripting command groups depending on what they do; see [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full index.
+These cmdlets dispatch across several VisioScripting command groups depending on what they do; see [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full index.
