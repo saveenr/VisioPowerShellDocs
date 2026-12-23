@@ -14,6 +14,8 @@ Join-VisioShape [-Shape <Shape[]>]
 | --- | --- | --- | --- |
 | `-Shape` | `Shape[]` | No | Shapes to group. If omitted, the active selection is grouped. |
 
+> **`-Shape` in module 5.1.0 and earlier** also acts on shapes that are already selected, and drawing a shape selects it. Run `Select-VisioShape SelectNone` first. Fixed in module 5.2.0: only the shapes you pass are used. See [issue #314](https://github.com/saveenr/VisioAutomation/issues/314).
+
 ## Examples
 
 ### Group the current selection

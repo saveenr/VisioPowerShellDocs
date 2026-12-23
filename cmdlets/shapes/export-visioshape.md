@@ -16,6 +16,8 @@ Export-VisioShape [-Filename] <String> [-Overwrite] [-Shape <Shape[]>]
 | `-Overwrite` | `SwitchParameter` | No | Allow overwriting an existing file. Without this switch the cmdlet refuses to clobber. |
 | `-Shape` | `Shape[]` | No | Shapes to export. If omitted, the active selection is used. When supplied, those shapes are first selected, then exported. |
 
+> **`-Shape` in module 5.1.0 and earlier** also acts on shapes that are already selected, and drawing a shape selects it. Run `Select-VisioShape SelectNone` first. Fixed in module 5.2.0: only the shapes you pass are used. See [issue #314](https://github.com/saveenr/VisioAutomation/issues/314).
+
 ## Examples
 
 ### Export the current selection to a PNG

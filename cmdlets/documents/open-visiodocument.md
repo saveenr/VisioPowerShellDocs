@@ -2,6 +2,8 @@
 
 The **Open-VisioDocument** cmdlet opens an existing Visio file from disk and returns the loaded document object. The cmdlet recognizes stencil extensions (`.vss`, `.vssx`, `.vst`, `.vstx`) and opens them as stencil documents; everything else is opened as a regular drawing.
 
+> **A drawing opens as an unsaved copy.** By default the cmdlet creates a new drawing based on the file, so the document has a name like `Drawing2`, an empty `Path`, and no link to the file. `Save-VisioDocument` needs a filename, and the original file is never changed unless you save over it. To open the file itself, use [`-Original`](#open-the-file-itself). See [issue #317](https://github.com/saveenr/VisioAutomation/issues/317).
+
 If no Visio application is currently running, the cmdlet starts one automatically.
 
 > **Templates and stencils are different.** Even though both go through this cmdlet, a template (`.vst` / `.vstx`) usually has an empty `Masters` collection of its own. The masters live in companion stencils that Visio auto-loads alongside the template. If you open a template and `Get-VisioMaster -Document $template` comes back empty, see [Templates vs. stencils](#templates-vs-stencils) below.
@@ -9,14 +11,15 @@ If no Visio application is currently running, the cmdlet starts one automaticall
 ## Syntax
 
 ```powershell
-Open-VisioDocument [-Filename] <String>
+Open-VisioDocument [-Filename] <String> [-Original]
 ```
 
 ## Parameters
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Filename` | `String` | Yes (positional) | Path to the file to open. Stencil extensions are detected and opened as stencils. |
+| `-Filename` | `String` | Yes (positional) | Path to the file to open. Stencil extensions are detected and opened as stencils. For a drawing, a relative path is resolved against the current PowerShell location (in module 5.1.0 and earlier, against the folder PowerShell was started in, so use a full path). |
+| `-Original` | `SwitchParameter` | No | Open the file itself instead of an unsaved copy, so that saving changes the file. Added in module 5.2.0. |
 
 ## Examples
 
@@ -25,6 +28,18 @@ Open-VisioDocument [-Filename] <String>
 ```powershell
 $doc = Open-VisioDocument "d:\foo.vsd"
 ```
+
+### Open the file itself
+
+Added in module 5.2.0.
+
+```powershell
+$doc = Open-VisioDocument "d:\foo.vsdx" -Original
+Set-VisioText "Updated"
+Save-VisioDocument   # saves back to d:\foo.vsdx
+```
+
+`-Original` also opens a stencil or template file for editing. It needs the path of an existing file, so a bare name of a built-in stencil such as `basic_u.vss` does not work with it.
 
 ### Open a stencil
 

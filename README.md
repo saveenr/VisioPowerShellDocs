@@ -1,5 +1,5 @@
 ---
-description: This documentation covers Visio PowerShell version 5.1.0
+description: This documentation covers Visio PowerShell version 5.2.0
 ---
 
 # Introduction

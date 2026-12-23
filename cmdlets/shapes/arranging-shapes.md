@@ -24,6 +24,8 @@ Format-VisioShape [-NudgeX <Double>] [-NudgeY <Double>]
 | `-DistributeVertical` | `SwitchParameter` | No | Space the selection evenly along the Y axis. |
 | `-Shape` | `Shape[]` | No | Shapes to operate on. If omitted, the active selection is used. When supplied, those shapes are first selected, then formatted. |
 
+> **`-Shape` in module 5.1.0 and earlier** also acts on shapes that are already selected, and drawing a shape selects it. Run `Select-VisioShape SelectNone` first. Fixed in module 5.2.0: only the shapes you pass are used. See [issue #314](https://github.com/saveenr/VisioAutomation/issues/314).
+
 ## Examples
 
 ### Nudge

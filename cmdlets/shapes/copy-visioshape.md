@@ -2,7 +2,7 @@
 
 The **Copy-VisioShape** cmdlet duplicates one or more shapes on the active page. It uses Visio's native duplicate operation, so the new shapes inherit all formatting and ShapeSheet values from the originals. After the cmdlet runs, the duplicated shapes become the active selection.
 
-The cmdlet does not return the new shapes; use [Get-VisioShape](selecting-shapes.md) afterward if you need handles to them.
+The cmdlet does not return the new shapes; use `Get-VisioShape -ActiveSelection` afterward if you need handles to them.
 
 ## Syntax
 
@@ -15,6 +15,8 @@ Copy-VisioShape [-Shape <Shape[]>]
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `-Shape` | `Shape[]` | No | Shapes to duplicate. If omitted, the active selection is duplicated. When supplied, those shapes are first selected, then duplicated. |
+
+> **`-Shape` in module 5.1.0 and earlier** also acts on shapes that are already selected, and drawing a shape selects it. Run `Select-VisioShape SelectNone` first. Fixed in module 5.2.0: only the shapes you pass are used. See [issue #314](https://github.com/saveenr/VisioAutomation/issues/314).
 
 ## Examples
 
@@ -38,11 +40,11 @@ Copy-VisioShape -Shape $shapes[0],$shapes[2]
 
 ### Capture the duplicated shapes
 
-Because the duplicates become the new selection, you can grab them right after with `Get-VisioShape`.
+Because the duplicates become the new selection, you can grab them right after with `Get-VisioShape -ActiveSelection`. (Without `-ActiveSelection` it returns every shape on the page.)
 
 ```powershell
 Copy-VisioShape -Shape $shapes[0]
-$copies = Get-VisioShape
+$copies = Get-VisioShape -ActiveSelection
 ```
 
 ## See also
