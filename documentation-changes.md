@@ -4,6 +4,11 @@ This page lists notable changes to the **Visio PowerShell** documentation, newes
 
 For the module's own release notes, see [Release history](developer-info/release-history.md).
 
+## 2026-12: Unreleased cmdlet changes
+
+* [Open-VisioDocument](cmdlets/documents/open-visiodocument.md) now says that it opens a drawing as an unsaved copy, and covers `-Original` (unreleased) and relative paths.
+* [Copy-VisioShape](cmdlets/shapes/copy-visioshape.md), [Join-VisioShape](cmdlets/shapes/create-groups.md), [Export-VisioShape](cmdlets/shapes/export-visioshape.md) and [Format-VisioShape](cmdlets/shapes/arranging-shapes.md) note that `-Shape` also acts on the current selection in module 5.1.0 and earlier.
+
 ## 2026-12: Cmdlet pages checked against the module
 
 * Every cmdlet now has a page or an entry in [Other cmdlets](cmdlets/other-cmdlets.md). New pages: [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md) and [Set-VisioShapeCells](cmdlets/shapecells/set-visioshapecells.md). The Container page is now [New-VisioContainer](cmdlets/container.md), with syntax and parameters.
