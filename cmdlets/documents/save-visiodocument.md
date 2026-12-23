@@ -12,7 +12,7 @@ Save-VisioDocument [[-Filename] <String>] [-Document <Document>]
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Filename` | `String` | No (positional) | If supplied, performs Save As to this path. If omitted, saves the document at its existing path. |
+| `-Filename` | `String` | No (positional) | If supplied, performs Save As to this path. If omitted, saves the document at its existing path. A document that has never been saved, including a drawing opened with [Open-VisioDocument](open-visiodocument.md) without `-Original`, has no path and needs a filename. |
 | `-Document` | `Document` | No | The document to save. If omitted, the active document is saved. |
 
 ## Examples
