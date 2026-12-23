@@ -25,7 +25,7 @@ This puts four rectangles on the active page, each 1.5 inches wide and 0.5 inche
 
 ## Size columns and rows individually
 
-Unreleased: added after module 5.1.0 ([#223](https://github.com/saveenr/VisioAutomation/issues/223)). Set `ColumnWidths` and `RowHeights`, in inches, before you draw the model:
+Added in module 5.2.0 ([#223](https://github.com/saveenr/VisioAutomation/issues/223)). Set `ColumnWidths` and `RowHeights`, in inches, before you draw the model:
 
 ```powershell
 $model.ColumnWidths = 2, 1.5

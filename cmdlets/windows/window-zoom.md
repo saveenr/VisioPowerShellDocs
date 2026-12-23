@@ -4,7 +4,7 @@ The **Format-VisioWindow** cmdlet controls the active window's zoom level and it
 
 The cmdlet has four forms. The default form sets only the window rectangle (`-Width`, `-Height`, `-X`, `-Y`) and leaves the zoom alone. The other three are mutually exclusive zoom forms: `-ZoomTo` for high-level zoom-to-fit operations, `-Zoom` for an absolute zoom factor, and `-ZoomRelative` for an incremental change. Each zoom form can also set the rectangle.
 
-> **Unreleased:** added after module 5.1.0 ([#290](https://github.com/saveenr/VisioAutomation/issues/290)). The rectangle-only form, `-X` and `-Y` on their own, and `-Width`, `-Height`, `-X` and `-Y` by position after the zoom parameter. In module 5.1.0 and earlier, every form required a zoom parameter, so `Format-VisioWindow -Width 900 -Height 700` failed with "Parameter set cannot be resolved", and `-Width` was missing from `Get-Command Format-VisioWindow -Syntax`. A zoom parameter combined with the rectangle by name (`-Zoom 1.5 -Width 900`) worked in every version.
+> **Added in module 5.2.0** ([#290](https://github.com/saveenr/VisioAutomation/issues/290)). The rectangle-only form, `-X` and `-Y` on their own, and `-Width`, `-Height`, `-X` and `-Y` by position after the zoom parameter. In module 5.1.0 and earlier, every form required a zoom parameter, so `Format-VisioWindow -Width 900 -Height 700` failed with "Parameter set cannot be resolved", and `-Width` was missing from `Get-Command Format-VisioWindow -Syntax`. A zoom parameter combined with the rectangle by name (`-Zoom 1.5 -Width 900`) worked in every version.
 
 ## Syntax
 

@@ -2,7 +2,7 @@
 
 The **Get-VisioShapeCells** cmdlet reads ShapeSheet cells from one or more shapes and returns the result as a `System.Data.DataTable`. The table has one row per shape and an extra `ShapeID` column to disambiguate them.
 
-> **Unreleased:** added after module 5.1.0. `-Cell` accepts the wildcards `*` and `?`. A pattern that matches no cell is an error. In module 5.1.0 and earlier, use full names: every wildcard fails with "Invalid cell names".
+> **Added in module 5.2.0:** `-Cell` accepts the wildcards `*` and `?`. A pattern that matches no cell is an error. In module 5.1.0 and earlier, use full names: every wildcard fails with "Invalid cell names".
 
 ## Syntax
 
@@ -15,7 +15,7 @@ Get-VisioShapeCells [-Cell <String[]>] [-Results] [-ResultType <ResultType>]
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Cell` | `String[]` | No | One or more cell names to read. Accepts wildcards (`*`, `?`) after module 5.1.0. If omitted, every known cell is returned. |
+| `-Cell` | `String[]` | No | One or more cell names to read. Accepts wildcards (`*`, `?`) in module 5.2.0 and later. If omitted, every known cell is returned. |
 | `-Results` | `SwitchParameter` | No | Return resolved cell values instead of formulas. |
 | `-ResultType` | `ResultType` | No | When `-Results` is set, the .NET type of returned values: `String` (default), `Double`, `Int`, or `Bool`. |
 | `-Shape` | `Shape[]` | No | Shapes to read from. If omitted, the active selection is used. |
@@ -43,7 +43,7 @@ $dt = Get-VisioShapeCells -Shape $shapes[0],$shapes[2]
 $dt = Get-VisioShapeCells -Cell "FillForeground","FillBackground","FillPattern"
 ```
 
-### Read cells by wildcard (unreleased)
+### Read cells by wildcard
 
 ```powershell
 # every cell whose name starts with Char
