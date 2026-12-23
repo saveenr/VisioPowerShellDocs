@@ -4,10 +4,16 @@ This page lists notable changes to the **Visio PowerShell** documentation, newes
 
 For the module's own release notes, see [Release history](developer-info/release-history.md).
 
-## 2026-12: Unreleased cmdlet changes
+## 2026-12: Visio PowerShell 5.2.0 release
 
-* [Open-VisioDocument](cmdlets/documents/open-visiodocument.md) now says that it opens a drawing as an unsaved copy, and covers `-Original` (unreleased) and relative paths.
-* [Copy-VisioShape](cmdlets/shapes/copy-visioshape.md), [Join-VisioShape](cmdlets/shapes/create-groups.md), [Export-VisioShape](cmdlets/shapes/export-visioshape.md) and [Format-VisioShape](cmdlets/shapes/arranging-shapes.md) note that `-Shape` also acts on the current selection in module 5.1.0 and earlier.
+* Notes that said "unreleased" are now plain version statements on these pages:
+  * [Open-VisioDocument](cmdlets/documents/open-visiodocument.md): a drawing opens as an unsaved copy, `-Original` opens the file itself, and how relative paths work.
+  * [Get-VisioShapeCells](cmdlets/shapecells/get-visioshapecells.md) and [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md): wildcards in `-Cell`.
+  * [Format-VisioWindow](cmdlets/windows/window-zoom.md): setting only the window rectangle.
+  * [Out-VisioApplication](cmdlets/visioapplication/out-visioapplication.md): connector styling carried by the document.
+  * [Drawing data tables](automatic-diagrams/drawing-data-tables.md): `ColumnWidths` and `RowHeights`.
+* [Copy-VisioShape](cmdlets/shapes/copy-visioshape.md), [Join-VisioShape](cmdlets/shapes/create-groups.md), [Export-VisioShape](cmdlets/shapes/export-visioshape.md) and [Format-VisioShape](cmdlets/shapes/arranging-shapes.md) note that `-Shape` also acted on the current selection before 5.2.0.
+* Updated [Version compatibility](developer-info/version-compatibility.md) and [Release history](developer-info/release-history.md) for 5.2.0.
 
 ## 2026-12: Cmdlet pages checked against the module
 
@@ -15,7 +21,7 @@ For the module's own release notes, see [Release history](developer-info/release
 * [Redo-VisioApplication](cmdlets/visioapplication/redo-visioapplication.md) is now in the table of contents.
 * Corrections:
   * [Select-VisioShape](cmdlets/shapes/selecting-shapes.md) `-Shapes` adds to the selection. The page said it replaces it.
-  * [Get-VisioShapeCells](cmdlets/shapecells/get-visioshapecells.md) `-Cell` does not accept wildcards in module 5.1.0 and earlier. The page said it does. They work after 5.1.0 (unreleased), also in [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md).
+  * [Get-VisioShapeCells](cmdlets/shapecells/get-visioshapecells.md) `-Cell` does not accept wildcards in module 5.1.0 and earlier. The page said it does. They work from 5.2.0, also in [Get-VisioPageCells](cmdlets/pages/get-visiopagecells.md).
   * [New-VisioShapeCells](cmdlets/shapecells/new-visioshapecells.md) and [New-VisioPageCells](cmdlets/pages/new-visiopagecells.md) `-Count` return one list object. The pages said an array.
   * [Copy-VisioShape](cmdlets/shapes/copy-visioshape.md): the example that captures the duplicates now uses `Get-VisioShape -ActiveSelection`. It returned every shape on the page.
   * [New-VisioContainer](cmdlets/container.md) needs at least one selected shape, and its example uses a master that exists in Visio 2013 and later.

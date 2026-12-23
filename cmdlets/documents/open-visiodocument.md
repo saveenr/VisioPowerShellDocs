@@ -18,8 +18,8 @@ Open-VisioDocument [-Filename] <String> [-Original]
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `-Filename` | `String` | Yes (positional) | Path to the file to open. Stencil extensions are detected and opened as stencils. For a drawing, a relative path is resolved against the current PowerShell location (unreleased; in module 5.1.0 and earlier, against the folder PowerShell was started in, so use a full path). |
-| `-Original` | `SwitchParameter` | No | Open the file itself instead of an unsaved copy, so that saving changes the file. Unreleased: added after module 5.1.0. |
+| `-Filename` | `String` | Yes (positional) | Path to the file to open. Stencil extensions are detected and opened as stencils. For a drawing, a relative path is resolved against the current PowerShell location (in module 5.1.0 and earlier, against the folder PowerShell was started in, so use a full path). |
+| `-Original` | `SwitchParameter` | No | Open the file itself instead of an unsaved copy, so that saving changes the file. Added in module 5.2.0. |
 
 ## Examples
 
@@ -31,7 +31,7 @@ $doc = Open-VisioDocument "d:\foo.vsd"
 
 ### Open the file itself
 
-Unreleased: added after module 5.1.0.
+Added in module 5.2.0.
 
 ```powershell
 $doc = Open-VisioDocument "d:\foo.vsdx" -Original
