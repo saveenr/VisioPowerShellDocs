@@ -89,7 +89,7 @@ $renderer.Render($p, $d)
 
 In this example the gap between neighboring nodes drops from about 3.1 inches (without the two settings) to about 1.5 inches, and the page from about 12.3 to 9.0 inches wide.
 
-The same settings are available in directed graph XML as the `layerseparation`, `edgelabelboxwidth` and `edgelabelboxheight` attributes of `<renderoptions>`; see the [XML format](https://saveenr.gitbook.io/visioautomation/directed-graph-xml#renderoptions).
+The same settings are available in directed graph XML as the `layerseparation`, `edgelabelboxwidth` and `edgelabelboxheight` attributes of `<renderoptions>`; see the [XML format](https://saveenr.gitbook.io/visioautomation/diagram-models/layouts/directed-graph/directed-graph-xml#less-than-renderoptions-greater-than).
 
 For the full object model, see [Directed graph](https://saveenr.gitbook.io/visioautomation/models/directed-graph) in the VisioAutomation docs.
 

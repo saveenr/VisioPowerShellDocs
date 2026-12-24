@@ -8,4 +8,4 @@ A Visio shape can carry one or more **hyperlinks**: targets that the user can na
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Hyperlink`](https://saveenr.gitbook.io/visioautomation/visio-scripting/hyperlink) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Hyperlink`](https://saveenr.gitbook.io/visioautomation/visio-scripting/hyperlink) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

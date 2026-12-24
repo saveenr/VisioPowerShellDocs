@@ -10,4 +10,4 @@ For UI-facing properties (Name / Value / Label / Prompt / Type / Format etc., sh
 
 ## On the C# side
 
-These cmdlets wrap the [`client.UserDefinedCell`](https://saveenr.gitbook.io/visioautomation/visio-scripting/user-defined-cell) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.UserDefinedCell`](https://saveenr.gitbook.io/visioautomation/visio-scripting/user-defined-cell) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

@@ -22,4 +22,4 @@ The PowerShell session binds to one Visio application at a time. Most cmdlets in
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Application`](https://saveenr.gitbook.io/visioautomation/visio-scripting/application) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Application`](https://saveenr.gitbook.io/visioautomation/visio-scripting/application) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

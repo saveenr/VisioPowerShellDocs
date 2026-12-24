@@ -10,4 +10,4 @@ The pattern is the same for all of them: build a cells object, set the propertie
 
 ## On the C# side
 
-Cell-level shape operations on the C# side go through [`client.ShapeSheet`](https://saveenr.gitbook.io/visioautomation/visio-scripting/shape-sheet), which exposes the batch reader / writer pattern. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+Cell-level shape operations on the C# side go through [`client.ShapeSheet`](https://saveenr.gitbook.io/visioautomation/visio-scripting/shape-sheet), which exposes the batch reader / writer pattern. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.
