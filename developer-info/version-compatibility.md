@@ -2,7 +2,7 @@
 
 Per-release reference table for the [`Visio`](https://www.powershellgallery.com/packages/Visio) PowerShell module, mapping each version to the PowerShell editions it supports, the .NET runtime its bundled DLLs target, and the contemporaneous [`VisioAutomation2010`](https://www.nuget.org/packages/VisioAutomation2010/) NuGet release that ships inside the module. Use it to pick the right module version for a given environment, or to confirm whether an older module will load into a constrained PowerShell host.
 
-For the matching .NET-side per-version matrix see the [VisioAutomation NuGet version compatibility](https://saveenr.gitbook.io/visioautomation/version-compatibility) page.
+For the matching .NET-side per-version matrix see the [VisioAutomation NuGet version compatibility](https://saveenr.gitbook.io/visioautomation/reference/version-compatibility) page.
 
 ## Modern era (changelog-tracked)
 
@@ -51,7 +51,7 @@ The bundled libraries moved from `net452` to `net472` in module `5.0.0`, after W
 
 ## See also
 
-* [VisioAutomation NuGet version compatibility](https://saveenr.gitbook.io/visioautomation/version-compatibility) (the matching matrix for the .NET library)
+* [VisioAutomation NuGet version compatibility](https://saveenr.gitbook.io/visioautomation/reference/version-compatibility) (the matching matrix for the .NET library)
 * [Release history](release-history.md) (per-version release notes for the PowerShell module)
 * [Visio version compatibility](../technical-notes/visio/version-compatibility.md) (which Visio versions the module supports, independent of module version)
 * [PowerShell version compatibility](../technical-notes/powershell/powershell-version-compatibility.md) (PowerShell host considerations)

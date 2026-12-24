@@ -80,7 +80,7 @@ Page: [Get-VisioPage](cmdlets/pages/get-visiopage.md). Shipped in 4.8.0.
   * 4.6.1 to 4.7.2: the `Visio.psd1` and csproj at each tag.
   * Older rows: best effort, from the [Release history](developer-info/release-history.md).
 * Notes that the manifest still declares `PowerShellVersion = '2.0'` for historical reasons. The real minimum was PowerShell 5.1 on .NET Framework 4.5.2.
-* Links to the [.NET-side compatibility table](https://saveenr.gitbook.io/visioautomation/version-compatibility). Closes [#161](https://github.com/saveenr/VisioAutomation/issues/161).
+* Links to the [.NET-side compatibility table](https://saveenr.gitbook.io/visioautomation/reference/version-compatibility). Closes [#161](https://github.com/saveenr/VisioAutomation/issues/161).
 
 ## 2026-05: Custom-property typed setters
 

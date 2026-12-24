@@ -50,4 +50,4 @@ $container = New-VisioContainer -Master $cont_m
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Container`](https://saveenr.gitbook.io/visioautomation/visio-scripting/container) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Container`](https://saveenr.gitbook.io/visioautomation/visio-scripting/container) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

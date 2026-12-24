@@ -8,4 +8,4 @@ Open a stencil with [`Open-VisioDocument`](../documents/open-visiodocument.md) b
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Master`](https://saveenr.gitbook.io/visioautomation/visio-scripting/master) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Master`](https://saveenr.gitbook.io/visioautomation/visio-scripting/master) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.

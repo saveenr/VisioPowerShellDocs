@@ -12,4 +12,4 @@ The two related cmdlets [`Select-VisioDocument`](../other-cmdlets.md) (switch wh
 
 ## On the C# side
 
-These cmdlets wrap the [`client.Document`](https://saveenr.gitbook.io/visioautomation/visio-scripting/document) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visio-scripting) for the full facade index.
+These cmdlets wrap the [`client.Document`](https://saveenr.gitbook.io/visioautomation/visio-scripting/document) command group on the VisioAutomation gitbook. See [VisioScripting.Client](https://saveenr.gitbook.io/visioautomation/visioscripting/visio-scripting) for the full facade index.
